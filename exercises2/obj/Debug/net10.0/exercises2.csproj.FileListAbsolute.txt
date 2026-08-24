@@ -1,0 +1,14 @@
+F:\Learning\programing\exercises2\bin\Debug\net10.0\exercises2.exe
+F:\Learning\programing\exercises2\bin\Debug\net10.0\exercises2.deps.json
+F:\Learning\programing\exercises2\bin\Debug\net10.0\exercises2.runtimeconfig.json
+F:\Learning\programing\exercises2\bin\Debug\net10.0\exercises2.dll
+F:\Learning\programing\exercises2\bin\Debug\net10.0\exercises2.pdb
+F:\Learning\programing\exercises2\obj\Debug\net10.0\exercises2.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning\programing\exercises2\obj\Debug\net10.0\exercises2.AssemblyInfoInputs.cache
+F:\Learning\programing\exercises2\obj\Debug\net10.0\exercises2.AssemblyInfo.cs
+F:\Learning\programing\exercises2\obj\Debug\net10.0\exercises2.csproj.CoreCompileInputs.cache
+F:\Learning\programing\exercises2\obj\Debug\net10.0\exercises2.dll
+F:\Learning\programing\exercises2\obj\Debug\net10.0\refint\exercises2.dll
+F:\Learning\programing\exercises2\obj\Debug\net10.0\exercises2.pdb
+F:\Learning\programing\exercises2\obj\Debug\net10.0\exercises2.genruntimeconfig.cache
+F:\Learning\programing\exercises2\obj\Debug\net10.0\ref\exercises2.dll
